@@ -17,6 +17,10 @@ Now that you can understand a little bit about what Selenium IDE is doing, you c
 If you wish to record an action that Selenium IDE is unable to perform, such as switching to another Firefox browser and back, you can manually enter commands into Selenium IDE. To do this, simply right click a blank are of the command list box and select "insert new command". Alternatively you can click the area just below the last command entered and then click the command text field.
 If you wish to start a new Test Case simply right click the Test Case box and select new Test Case. 
 To clear the command field box of commands right click it and select clear all.
+To export the commands generated through the test to a programming language suited for visual studio select the test you wish to export. Then click "file" and select "export test case as..." then select the language you wish to export it as.
+
+### Additional Tools
 
 For more help with using Selenium IDE check out this [tutorial](http://www.guru99.com/first-selenium-test-script.html).
 
+An additional tool that may be useful for finding the correct value of target elements is [Firebug](https://getfirebug.com/whatisfirebug). If you wish, you can download the appropriate Firebug version for your Firefox browser [here](https://getfirebug.com/downloads).
