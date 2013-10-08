@@ -1,0 +1,1 @@
+Sauce Labs is an online service that specializes in allowing Javascript and Selenium tests to be run through the cloud. These tests can be run on a multitude of machines and across a wide variety of operating system and  browsers. You can find more information on Sauce Labs [here](https://saucelabs.com/docs/sauce-vs-local).
