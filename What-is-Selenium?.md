@@ -1,0 +1,2 @@
+Selenium automates browsers. It is useful primarily for testing web application and automating web-based administration. You can find more information on Selenium [here](http://docs.seleniumhq.org/). 
+Selenium IDE Version 2.4.0 was used to help build the SharpSauce Library. Selenium IDE is a Firefox plugin that allows a user to record the actions made in a Firefox browser. These actions can then be played back, modified or even exported as tests C#, Java, or other languages. You can download the Selenium IDE plugin [here](http://docs.seleniumhq.org/download/).
