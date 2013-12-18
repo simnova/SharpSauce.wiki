@@ -45,4 +45,4 @@ Press the F6 key. This will build the solution. Now, navigate to the Test Explor
 
 <h2>The Next Step</h2>
 Now that you have run your first test, this concludes the first part of the SharpSauce tutorial. In part 2, we will look at how to put your own scripts into SharpSauce.
-Click here to move on to part 2
+Click [here](https://github.com/simnova/SharpSauce/wiki/Using-Your-Test-Scripts-in-SharpSauce-%5BPart-2%5D) to move on to part 2
