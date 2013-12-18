@@ -20,18 +20,23 @@ Now scroll down to the code that says [TestMethod]. This is the method that will
 
 The first thing the method "ExampleTestRemote()" does is read all the lines in the given text file. The file (OS-Browser-Combo-San.txt, in this case) resides in the SharpSauce\ExampleTestProject\bin\Debug folder. The file contains three browser/OS combinations for Sauce Labs to test. (san means three in Japanese!) Next, the method configures a new test for each line in the file, since each line represents a browser/OS combination it is essentially creating a new test for each combination. The only code you will change here would be TestName, ScreenResolution, Timeout, BuildNumber, and Tags.
 
-TestName: The testname is what Sauce Labs will call your session. SharpSauce will automatically append " on [browser/OS combination]" to the end of your testname. 
+TestName: The testname is what Sauce Labs will call your session. SharpSauce will automatically append " on [browser/OS combination]" to the end of your testname.
+ 
 ScreenResolution: This tells Sauce Labs what to set the screen resolution as. For now, don't worry about this.
+
 Timeout: This tells Sauce Labs how long to wait for a command before giving a timeout error. By default it is set to 30 seconds.
+
 Buildnumber: The build number is simply a number that corresponds to the build of your test. You can leave this blank, or even delete this line. It simply is for convenience of organizing your tests.
+
 Tags: Like build numbers, tags are optional as well and provide more information about your tests, and giving you more information to organize your tests by.
 
 The last piece of code that isn't commented out is "var results = sauceLabs.RunRemoteTestCase(driver, TutorialDemoTestCase)" This line runs the TutorialDemoTestCase procedure, which is where your test script code will reside.
-(image to come)
 
 Now look at the TutorialDemoTestCase procedure. This is where you will be placing your test scripts. There is already an example test script in place. What the script will do is navigate to Google (The baseURL variable was defined as https://www.google.com/ at the top of UnitTest3.cs), Search for "Selenium", then click on the "Selenium - Web Browser Automation" link.
 
 <h2>Run the Test</h2>
+(image to come)
+
 Press the F6 key. This will build the solution. Now, navigate to the Test Explorer panel and right click on ExampleTestRemote. It may be collapsed under Slow > 1sec. Select Run test. This should start the test in Sauce Labs. You will see on your home page that a new Session is being run. In anywhere from 15-20 seconds, the test should be completed.
 
 <h2>The Next Step</h2>
