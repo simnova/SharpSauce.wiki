@@ -41,11 +41,11 @@ Browser versions are integers. Not decimal numbers. If you wish to use a browser
 <b>Linux</b> = linux
 
 <h2>Mobile Browsers</h2>
-Mobile browsers are implemented a bit differently than regular browsers there are only a small number of mobile browsers and platforms supported by Sauce Labs, and therefore supported by SharpSauce. They are listed below:
+Mobile browsers are implemented a bit differently than regular browsers. There are only a small number of mobile browsers and platforms supported by Sauce Labs, and therefore supported by SharpSauce. They are listed below:
 
 <b>Android 4.0</b> = android4
 <br>
-<b>Anddroid 4.0 Tablet</b> = android4tablet
+<b>Android 4.0 Tablet</b> = android4tablet
 <br>
 <b>iPhone 4.3</b> = iphone43
 <br>
