@@ -41,7 +41,7 @@ Now look at the TutorialDemoTestCase procedure. This is where you will be placin
 <h2>Run the Test</h2>
 ![RuntheTest1](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/GettingStartedImg4.png)
 
-Press the F6 key. This will build the solution. Now, navigate to the Test Explorer panel and right click on ExampleTestRemote. It may be collapsed under Slow > 1sec. Select Run test. This should start the test in Sauce Labs. You will see on your home page that a new Session is being run. In anywhere from 15-20 seconds, the test should be completed.
+Press the F6 key. This will build the solution. Now, navigate to the Test Explorer panel and right click on ExampleTestRemote. It may be collapsed under Not Run. Select Run test. This should start the test in Sauce Labs. You will see on your home page that a new Session is being run. In anywhere from 15-20 seconds, the test should be completed.
 
 <h2>The Next Step</h2>
 Now that you have run your first test, this concludes the first part of the SharpSauce tutorial. In part 2, we will look at how to put your own scripts into SharpSauce.
