@@ -27,7 +27,6 @@ Browser versions are integers. Not decimal numbers. If you wish to use a browser
 <br>
 <b>Windows 8</b> = win8
 <br>
-
 <b>Windows 7</b> = win7
 <br>
 <b>Windows XP</b> = winXP
