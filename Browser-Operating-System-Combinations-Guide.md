@@ -27,6 +27,7 @@ Browser versions are integers. Not decimal numbers. If you wish to use a browser
 <br>
 <b>Windows 8</b> = win8
 <br>
+
 <b>Windows 7</b> = win7
 <br>
 <b>Windows XP</b> = winXP
@@ -38,3 +39,30 @@ Browser versions are integers. Not decimal numbers. If you wish to use a browser
 <b>Mavericks (OS X 10.9)</b> = Mavericks
 <br>
 <b>Linux</b> = linux
+
+<h2>Mobile Browsers</h2>
+Mobile browsers are implemented a bit differently than regular browsers there are only a small number of mobile browsers and platforms supported by Sauce Labs, and therefore supported by SharpSauce. They are listed below:
+
+<b>Android 4.0</b> = android4
+<br>
+<b>Anddroid 4.0 Tablet</b> = android4tablet
+<br>
+<b>iPhone 4.3</b> = iphone43
+<br>
+<b>iPhone 5</b> = iphone5
+<br>
+<b>iPhone 5.1</b> = iphone51
+<br>
+<b>iPhone 6</b> = iphone6
+<br>
+<b>iPhone 6.1</b> = iphone61
+<br>
+<b>iPad 4.3</b> = ipad43
+<br>
+<b>iPad 5</b> = ipad5
+<br>
+<b>iPad 5.1</b> = ipad51
+<br>
+<b>iPad 6</b> = ipad6
+<br>
+<b>iPad 6.1</b> = ipad61
