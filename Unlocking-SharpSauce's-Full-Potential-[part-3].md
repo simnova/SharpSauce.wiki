@@ -28,6 +28,8 @@ Any text files you create should have this format:
 <br>
 [Final Browser/OS combination]
 
+
+How the basic test works is it reads a line of the text file, corresponding to a browser/OS combination, then runs the test on that specific combination. When the test ends, assuming no errors have occurred,  SharpSauce will move onto the next line and run the same test on the new combination. This process continues until the program reaches the end of the file. So if you have one combination in the text file and run the test, it will run the test on that combination. If you have five combinations, then it will run the same test on all five combinations in the order they are in the file.
 Now let's discuss what a Browser/OS combination looks like.
 
 <h2>Browser/OS Combinations</h2>
@@ -36,3 +38,18 @@ A browser/OS combination is a string of characters that represent a browser and 
 gc31win7
 <br>
 This is the general form that a browser/OS string will take: [browser][browser version (number)][OS]. In the above example gc is the browser (Google chrome), 31 is the browser version and win7 is the operating system (Windows 7). There is a dedicated guide found [here](https://github.com/simnova/SharpSauce/wiki/Browser-Operating-System-Combinations-Guide) for referencing supported browser/OS combinations.
+
+
+<h2>Booleans and You</h2>
+Let's switch gears here and discuss that "Return True;" statement in the TutorialDemoTestCase. First, a little background on the TutorialDemoTestCase. This test case is a procedure, meaning it must return something before it can be completed. That 'something' is the variable type, which is defined right before the name "TutorialDemoTestCase". The variable type is "bool". Bool is short for Boolean. A Boolean is a variable that has one of either two values, true or false. Right now the TutorialDemoTestCase always returns true. This doesn't reflect real test scenarios, because we want the value to change to either true or false based on the results of the test. With that in mind, let's look at how to change the result based on your test.
+
+<h2>Verifying Test Results</h2>
+Looking at the tutorial, the test clicks the link to the Selenium website, but never verifies that the page actually loads. Let's add some code to rectify that mistake. A good way to check if the page has loaded would be to check the title of the webpage. Currently, the best way to do this would be to add these lines before "return true;":
+
+String expectedTitle = "Selenium - Web Browser Automation";
+bool results = driver.Title == expectedTitle;
+
+and change "return true;" to "return results;". 
+Finally, go up to ExampleTestRemote() and remove the "//" characters from the line "// Assert.IsTrue(results);".
+<br>
+Great. So, now, what did we just do? The first of the two lines we just added creates a string variable that represents what we expect the webpage title to be. The second line compares the actual webpage title (that is the driver.Title part) and the expected title. If they match, then results becomes true, if they don't then results becomes false. Return results then returns whatever value results is and in ExampleTestRemote the variable "results" in there is set to the value of results from.
