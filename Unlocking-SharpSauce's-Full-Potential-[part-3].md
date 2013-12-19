@@ -35,4 +35,4 @@ A browser/OS combination is a string of characters that represent a browser and 
 <br>
 gc31win7
 <br>
-This is the general form that a browser/OS string will take: [browser][browser version (number)][OS]. In the above example gc is the browser (Google chrome), 31 is the browser version and win7 is the operating system (Windows 7). 
+This is the general form that a browser/OS string will take: [browser][browser version (number)][OS]. In the above example gc is the browser (Google chrome), 31 is the browser version and win7 is the operating system (Windows 7). There is a dedicated guide found [here](https://github.com/simnova/SharpSauce/wiki/Browser-Operating-System-Combinations-Guide) for referencing supported browser/OS combinations.
