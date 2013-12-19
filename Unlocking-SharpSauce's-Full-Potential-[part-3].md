@@ -34,3 +34,5 @@ Now let's discuss what a Browser/OS combination looks like.
 A browser/OS combination is a string of characters that represent a browser and operating system that SauceLabs should run a test in. If you open a text file with "OS-Browser-Combo" in the name you should see something like: 
 <br>
 gc31win7
+<br>
+This is the general form that a browser/OS string will take: [browser][browser version (number)][OS]. In the above example gc is the browser (Google chrome), 31 is the browser version and win7 is the operating system (Windows 7). 
