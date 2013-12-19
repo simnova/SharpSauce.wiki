@@ -31,19 +31,19 @@ wait.Until(ExpectedConditions.ElementExists(By.LinkText("Selenium - Web Browser 
 The first line line sets up a wait variable that enables the webdriver to wait for a specific command for up to a minute. The second line will actually utilize the wait variable to wait for the link to appear before executing the next command. The code should now look like this:
 
 //Insert your test script here
-
+<br>
 var wait = new WebDriverWait(driver, TimeSpan.FromMinutes(1));
-
+<br>
 driver.Navigate().GoToUrl(baseURL + "/");
-
+<br>
 driver.FindElement(By.Id("gbqfq")).Clear();
-
+<br>
 driver.FindElement(By.Id("gbqfq")).SendKeys("Selenium");
-
+<br>
 wait.Until(ExpectedConditions.ElementExists(By.LinkText("Selenium - Web Browser Automation")));
-
+<br>
 driver.FindElement(By.LinkText("Selenium - Web Browser Automation")).Click();
-
+<br>
 return true;
 
 
