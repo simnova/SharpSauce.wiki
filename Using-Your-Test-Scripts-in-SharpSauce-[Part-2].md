@@ -51,5 +51,7 @@ return true;
 
 Now if we run it, the test will run and that brings us back to the end of part 1. This concludes part 2. In part 3 we will look at advanced features of SharpSauce as well as having tests actually verify objectives.
 
+Click [here](https://github.com/simnova/SharpSauce/wiki/Unlocking-SharpSauce's-Full-Potential-%5Bpart-3%5D) to move on to part 3.
+<br>
 Missed part 1? No problem. Just click [here](https://github.com/simnova/SharpSauce/wiki/Getting-Started-and-Running-Your-First-Test--%5BPart-1%5D).
 
