@@ -22,7 +22,7 @@ Find the method under the [Test] declaration. In our case it is TheLiteTest() me
 
 ![InsertTestScript4](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/InsertingTestScript4.png)
 
- Now we can get rid of all those errors. Right click on the LiteTest.cs and select exclude from project. Now the only error is that we don't return a value with the TutorialDemoTestCase. This can be fixed by typing "return true;" under your code. We will go over what this means and how this works with tests later. Now we can run the test, but as it is, it will produce an error. This error isn't from the code but actually the test itself. What will happen is that the webdriver will type in "Selenium" and <b>instantly</b> look for the link. This produces an error because the link isn't there for another few nanoseconds. To resolve this we need two lines of code:
+ Now we can get rid of all those errors. Right click on the LiteTest.cs and select exclude from project. Now the only error is that we don't return a value with the TutorialDemoTestCase. This can be fixed by typing "return true;" under your test script. We will go over what this means and how this works with tests later. Now we can run the test, but, as it is, it will produce an error. This error isn't from the code but actually the test itself. What will happen is that the webdriver will type in "Selenium" and <b>instantly</b> look for the link. This produces an error because the link isn't there for another few nanoseconds. To resolve this we need two lines of code:
 
 var wait = new WebDriverWait(driver, TimeSpan.FromMinutes(1));
 
