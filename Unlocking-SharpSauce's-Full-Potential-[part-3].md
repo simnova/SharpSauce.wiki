@@ -55,3 +55,13 @@ bool results = driver.Title == expectedTitle;
 and change "return true;" to "return results;". 
 <br>
 Great. So, now, what did we just do? The first line is another wait command. This command specifically waits for an element found on the Selenium home page. The first of the remaining two lines we just added create a string variable that represents what we expect the webpage title to be. The second line compares the actual webpage title (that is the driver.Title part) and the expected title. If they match, then results becomes true, if they don't then results becomes false. Return results then returns whatever value results is and gives it to ExampleTestRemote.
+
+
+<h2>Parallel Tests Vs. Sequential Tests</h2>
+You may have noticed that below the ExampleTestRemote() method there is another method called ExampleTestRemoteParallel. These two methods accomplish the same thing, but behave very differently. ExampleTestRemote completes its tests sequentially, meaning that it goes down the list of browser/OS combinations one at a time, as in "in sequence". It completes a test for one combination, then moves on to the next. ExampleTestRemoteParallel runs the tests in parallel. This means that the same test is run on multiple browser/OS combinations at the same time. Because multiple tests are run at the same time, running tests in parallel is an effective way to cut down the overall run time of a test suite. The number of tests that can run in parallel depends on your Sauce Labs account. If you have a free account you will only be able to run two tests at the same time. Although, Sauce Labs will sometimes run more than two tests in parallel for unknown reasons. Upgrading your Sauce Labs account can allow you to reliably run as many as 10 tests in parallel.
+<br>
+Since running tests in parallel accomplishes the same thing as sequential test, and the overall test time is cut down significantly, why have two different methods to accomplish the same thing? Well, the truth is that both methods have their own unique pros and cons and you may wish to use one over the other in different situations. While parallel tests are faster in real time, Sauce Labs appears to actually bill you for more minutes than if you had run them sequentially. This is because Sauce Labs runs each test, whether parallel or sequential, on a brand new virtual machine. It then bills you for the time on each machine, as well as what appears as an additional charge for using machines in parallel.
+
+
+<h3>Sequential Test Pros</h3>
+* 
