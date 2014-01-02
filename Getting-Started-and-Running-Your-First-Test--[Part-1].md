@@ -11,7 +11,7 @@ Note: Images too small? They are available (in their original size) in the wiki 
 
 When you open the project you should get a window looking like something above. The only thing you may be missing is the Test Explorer panel on the left. If you are missing that panel, simply go to Test -> Windows -> Test Explorer. 
 
-Now over in panel to the right (Solution Explorer) un-collapse the "ExampleTestProject" item. This should reveal a list of subitems related to the project. Near the bottom should be a file called UnitTest3.cs Click on that. Your screen main panel should now be populated with the code from UnitTest3.cs.
+Now over in panel to the right (Solution Explorer) un-collapse the "ExampleTestProject" item. This should reveal a list of sub-items related to the project. Near the bottom should be a file called UnitTest3.cs Click on that. Your screen main panel should now be populated with the code from UnitTest3.cs.
 
 ![GettingStarted2](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/GettingStartedImg2.png)
 
@@ -19,36 +19,36 @@ Find the private constant strings UserName and AccessKey. These variables are me
 You may notice that under these variables are a host of other variables that are important for proper test configuration. We will briefly go over each of these variables.
 <br>
 <br>
-baseURL: This is the url where your script will start. If you are importing your test script from Selenium, this variable can be copied from your test script.
+<b>baseURL:</b> This is the URL where your script will start. If you are importing your test script from Selenium, this variable can be copied from your test script.
 <br>
-TextFile: This is the name and extension of the text file that contains a list of the browser/OS combinations to be tested.
+<b>TextFile:</b> This is the name and extension of the text file that contains a list of the browser/OS combinations to be tested.
 <br>
-_TestName: The testname is what Sauce Labs will call your session. SharpSauce will automatically append " on [browser/OS combination]" to the end of your testname.
+<b>\_TestName:</b> The testname is what Sauce Labs will call your session. SharpSauce will automatically append " on [browser/OS combination]" to the end of your testname.
 <br>
-_ScreenResolution: This tells Sauce Labs what to set the screen resolution as. For now, don't worry about this.
+<b>\_ScreenResolution:</b> This tells Sauce Labs what to set the screen resolution as. For now, don't worry about this.
 <br>
-_Timeout: This tells Sauce Labs how long to wait for a command before giving a timeout error. By default it is set to 30 seconds.
+<b>\_Timeout:</b> This tells Sauce Labs how long to wait for a command before giving a timeout error. By default it is set to 30 seconds.
 <br>
-_Buildnumber: The build number is simply a number that corresponds to the build of your test. You can leave this blank,if you wish. It simply is for convenience of organizing your tests.
+<b>\_Buildnumber:</b> The build number is simply a number that corresponds to the build of your test. You can leave this blank,if you wish. It simply is for convenience of organizing your tests.
 <br>
-_Tags_seq: Like build numbers, tags are optional as well and provide more information about your tests, and giving you more information to organize your tests by. This variable is specifically for tests that are run sequentially.
+<b>\_Tags\_seq:</b> Like build numbers, tags are optional as well and provide more information about your tests, and giving you more information to organize your tests by. This variable is specifically for tests that are run sequentially.
 <br>
-_Tags_parall: Like build numbers, tags are optional as well and provide more information about your tests, and giving you more information to organize your tests by. This variable is specifically for tests that are run in parallel.
+<b>\_Tags\_parall:</b> Like build numbers, tags are optional as well and provide more information about your tests, and giving you more information to organize your tests by. This variable is specifically for tests that are run in parallel.
 <br>
-timeoutInMinutes: This variable tells Sauce Labs how long you expect an entire parallel test to take. Changing this variable only affects parallel tests. Tests run in sequence have a default expected duration of one minute per test. It is important that the value is large enough to accomodate the entire parallel test, otherwise you will run into several errors.
+<b>timeoutInMinutes:</b> This variable tells Sauce Labs how long you expect an entire parallel test to take. Changing this variable only affects parallel tests. Tests run in sequence have a default expected duration of one minute per test. It is important that the value is large enough to accommodate the entire parallel test, otherwise you will run into several errors.
 <br>
 
-Now scroll down to the code that says "//Remote Test Sequential Template".This is the method that will run your test. I will briefly go over how this code works. You may need to uncollapse this in order to see the code. 
+Now scroll down to the code that says "//Remote Test Sequential Template".This is the method that will run your test. I will briefly go over how this code works. You may need to un-collapse this in order to see the code. 
 
 <h2>Understanding How it Works</h2>
 ![UnderstandingHowitWorks1](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/GettingStartedImg3.png)
 
 One thing to keep in mind about this template is that you generally should not have to make changes to the code found in the template.
-The first thing the method "ExampleTestRemote()" does is read all the lines in the given text file. The file (OS-Browser-Combo-San.txt, in this case) resides in the SharpSauce\ExampleTestProject\bin\Debug folder. The file contains three browser/OS combinations for Sauce Labs to test. (san means three in Japanese!) Next, the method configures a new test for each line in the file, since each line represents a browser/OS combination it is essentially creating a new test for each combination. SharpSauce uses the values of the variables we previously discussed to properly configure each test. 
+The first thing the method "ExampleTestRemote()" does is read all the lines in the given text file. The file (OS-Browser-Combo-San.txt, in this case) resides in the SharpSauce\ExampleTestProject\bin\Debug folder. The file contains three browser/OS combinations for Sauce Labs to test. (San means three in Japanese!) Next, the method configures a new test for each line in the file, since each line represents a browser/OS combination it is essentially creating a new test for each combination. SharpSauce uses the values of the variables we previously discussed to properly configure each test. 
 
 Now look at the line that says "var results = sauceLabs.RunRemoteTestCase(driver, TutorialDemoTestCase)". This line runs the TutorialDemoTestCase procedure, which is where your test script code will reside.
 
-The lines of code after the above line exist to capture and record which browser/os combinations fail a given test.
+The lines of code after the above line exist to capture and record which browser/OS combinations fail a given test.
 
 That covers the ExampleTestProject, you may collapse this code, if you wish.
 
