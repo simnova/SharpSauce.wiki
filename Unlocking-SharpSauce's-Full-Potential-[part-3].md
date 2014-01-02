@@ -54,7 +54,7 @@ bool results = driver.Title == expectedTitle;
 
 and change "return true;" to "return results;". 
 <br>
-Great. So, now, what did we just do? The first line is another wait command. This command specifically waits for an element found on the Selenium home page. The first of the remaining two lines we just added create a string variable that represents what we expect the webpage title to be. The second line compares the actual webpage title (that is the driver.Title part) and the expected title. If they match, then results becomes true, if they don't then results becomes false. Return results then returns whatever value results is and gives it to ExampleTestRemote.
+Great. So, now, what did we just do? The first line is another wait command. This command specifically waits for an element found on the Selenium home page to appear. The first of the remaining two lines create a string variable that represents what we expect the webpage title to be. The second line compares the actual webpage title (that is the driver.Title part) and the expected title. If they match, then results becomes true, if they don't then results becomes false. Return results then returns whatever value results is and gives it to ExampleTestRemote.
 
 
 <h2>Parallel Tests Vs. Sequential Tests</h2>
