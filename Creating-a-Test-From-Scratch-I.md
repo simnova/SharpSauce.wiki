@@ -144,3 +144,4 @@ namespace ExampleTestProject
 
 }
 ```
+That is all for part I. In part II we look at building a test script from scratch. Click here to check out part II.
