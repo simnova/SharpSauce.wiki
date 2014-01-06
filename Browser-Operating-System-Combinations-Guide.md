@@ -20,7 +20,7 @@ Example: Google Chrome ver.31 on Windows 7 = gc31win7
 <b>Safari</b> = safari
 <br>
 <h3><u>Browser Versions</u></h3>
-Browser versions are integers. Not decimal numbers. If you wish to use a browser like Fire Fox 3.6, then that browser version will be 36. No decimal in between 3 and the 6.
+Browser versions are integers. Not decimal numbers. If you wish to use a browser like Fire Fox 3.6, then that browser version will be 36. No decimal in between the 3 and the 6.
 
 <h3><u>Operating Systems</u></h3>
 <b>Windows 8.1</b> = win81
