@@ -1,6 +1,8 @@
 This page is dedicated to be a reference for creating browser/OS combinations.
 <br>
 For a list of browser/OS combinations that SharpSauce and Sauce Labs support check this [page](https://saucelabs.com/platforms).
+<br>
+Note: These combinations are case-sensitive. gc and Gc are two completely different browsers as far as SharpSauce is concerned. Make sure that if you reference a browser/OS combination, everything is in the case it should be. 
 
 <h2>Browser/OS Combination Formula</h2>
 [Browser][Browser Version][Operating System]
