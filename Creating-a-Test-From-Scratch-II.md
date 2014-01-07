@@ -66,3 +66,18 @@ Unfortunately, we can't use the size or specialAttribute1 since those two attrib
 So that covers logging into a webpage that uses text fields to log in. Next, we will look at radio buttons and drop down menus.
 <h2>Radio Buttons and Drop Down Menus</h2>
 So now that you have logged in to Mercury Tours using the "tutorial" account you should be at a new webpage with a couple radio buttons and drop down menus. These sort of elements are common on web apps, but, surprisingly, Selenium created test scripts can't handle these elements. Fortunately, SharpSauce can handle these elements. 
+<h3>Radio Buttons</h3> 
+The first element on this new page is a radio button that requests you select either a "Round Trip" or "One Way" trip. Use the magnifying glass tool to select one of the clickable buttons. In the image below, I selected the "One Way" button. 
+<br>
+{Image Go Here!]
+<br>
+Much like the text field elements on the previous page, this element has three attributes: 
+<br>
+`<input type="radio" name="tripType" value="oneway"`
+<br>
+If you type "driver.SelectDropDownValueByName( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "DropDownName" and the second is another string called "value". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
+<br>
+`driver.SelectDropDownValueByName("tripType", "oneway")`
+<br>
+This makes the SharpSauceDriver search for elements that have a "tripType" name, and it then finds the one with the value "oneway", and selects it. 
+That was easy. The other two selectdropdown methods work similar to this one. "ID" functions the same as "name", except requires the ID attribute. The SelectDropDownByAttribute is a little bit different. This requires three parameters instead of two. It needs an attribute of the element, the value that that attribute has, and it also needs the value of the value attribute of the element.
