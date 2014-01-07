@@ -73,7 +73,7 @@ The first element on this new page is a radio button that requests you select ei
 <br>
 Much like the text field elements on the previous page, this element has three attributes: 
 <br>
-`<input type="radio" name="tripType" value="oneway"`
+`<input type="radio" name="tripType" value="oneway">`
 <br>
 If you type "driver.SelectDropDownValueByName( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "DropDownName" and the second is another string called "value". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
 <br>
