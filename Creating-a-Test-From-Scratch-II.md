@@ -75,9 +75,35 @@ Much like the text field elements on the previous page, this element has three a
 <br>
 `<input type="radio" name="tripType" value="oneway">`
 <br>
-If you type "driver.SelectDropDownValueByName( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "DropDownName" and the second is another string called "value". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
+If you type "driver.clickRadioButton( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "ButtonName" and the second is another string called "buttonValue". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
 <br>
-`driver.SelectDropDownValueByName("tripType", "oneway")`
+`driver.clickRadioButton("tripType", "oneway");`
 <br>
-This makes the SharpSauceDriver search for elements that have a "tripType" name, and it then finds the one with the value "oneway", and selects it. 
-That was easy. The other two selectdropdown methods work similar to this one. "ID" functions the same as "name", except requires the ID attribute. The SelectDropDownByAttribute is a little bit different. This requires three parameters instead of two. It needs an attribute of the element, the value that that attribute has, and it also needs the value of the value attribute of the element.
+This makes the SharpSauceDriver search for elements that have a "tripType" name, and it then finds the one with the value "oneway", and clicks on it. 
+That was easy. Now you have just clicked on the desired radio button. Let's now select an item from a drop down menu.
+<h3>Drop Down Menus</h3>
+Now that we have clicked on a radio button, we can move on and select an item from one of the many drop down menus on the webpage. We may as well choose the drop down menu right below the two radio buttons we looked at previously. This menu is for selecting the number of passengers. Let's see how to use SharpSauce to select a certain number of passengers.
+<br>
+Much like the login methods we have three different methods for selecting a value from a drop down menu: 
+<br>
+SelectDropDownValueByAttribute
+<br>
+SelectDropDownValueByID
+<br>
+SelectDropDownValueByName
+<br>
+These methods work much like the loginBy methods. Just like the loginBy methods, we will have to know more about the attributes of the element. Use the magnifying glass tool to select the drop down menu next to the text "Passengers: " as shown in the picture below.
+<br>
+[Image Go To Here!]
+<br>
+Interestingly enough, this element only has a name attribute. Luckily, we are covered because we have a SelectDropDownValueByName method. So, if we wanted to use this method to select 3 passengers instead of 1 we could use the SelectDropDownValueByName method like so:
+<br>
+`SelectDropDownValueByName("passCount", "3");`
+<br>
+As you may have figured, the first parameter is the name attribute of the drop down element. The second parameter is which value you want to select from the menu. Both of these parameters are strings. This is important. You may have noticed that the code for the element is collapsible, and that if you un-collapse it, you can see the code for each option has a value, and that value is an integer. You actually don't have to worry about this value. The value that you should use as a parameter is the actual value that appears in the menu on the webpage. To demonstrate this we can use the "On: " menu below the "Departing From: " drop down menu. This menu contains all twelve months. No numbers. The name attribute is "fromMonth". If we wanted to select July from this menu we would use the SelectDropDownValueByName method like this:
+<br>
+`SelectDropDownValueByName("fromMonth", "July");`
+<br>
+Notice that through the magnifying glass tool, selecting the month menu and un-collapsing it reveals that even though all the items in the menu are strings of letters, their values in code are integers. However, we still used the actual in-menu item name. 
+<br>
+This concludes this tutorial. We have covered logging in, radio buttons, and drop down menus. All of the features we have covered are SharpSauce specific and created to help you maximize the thoroughness of your tests while minimizing your code.
