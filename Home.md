@@ -23,7 +23,7 @@ Here is a three-part tutorial that will help you get started and run your first 
 <h2>Going Beyond the Tutorial</h2>
 Here are a few extra pages that detail how you might go about creating your own test file.
 * [Creating a Test From Scratch I](https://github.com/simnova/SharpSauce/wiki/Creating-a-Test-From-Scratch-I) Details how to set up a new class to run your scripts.
-* [Creating a Test From Scratch II](https://github.com/simnova/SharpSauce/wiki/Creating-a-Test-From-Scratch-II) Details how to create a test script without the aid of Selenium IDE, and goes into more depth about SharpSauce methods which can help increase testing efficiency, but minimize code.
+* [Creating a Test From Scratch II](https://github.com/simnova/SharpSauce/wiki/Creating-a-Test-From-Scratch-II) Details how to create a test script without the aid of Selenium IDE, and goes into more depth about SharpSauce methods which can help increase testing efficiency, but minimize code. This section includes how to deal with logging in, radio buttons, and drop down menus.
 
 <h2> Reference Guides</h2>
 The following are guides to help you better understand the nuances of SharpSauce.
