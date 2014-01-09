@@ -75,12 +75,12 @@ Much like the text field elements on the previous page, this element has three a
 <br>
 `<input type="radio" name="tripType" value="oneway">`
 <br>
-If you type "driver.clickRadioButton( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "ButtonName" and the second is another string called "buttonValue". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
+If you type "driver.clickRadioButtonByName( " Visual Studio will tell you that you need two parameters for this method. The first is a string, "ButtonName" and the second is another string called "buttonValue". Hopefully the names are self-explanatory, but just in case: The first parameter is the value of the name attribute of the element. The second parameter is the value of the value attribute. Time for an example. By default, the page has the "Round Trip" button selected. What if we wanted to select the "One Way" button? We could use this line:
 <br>
-`driver.clickRadioButton("tripType", "oneway");`
+`driver.clickRadioButtonByName("tripType", "oneway");`
 <br>
-This makes the SharpSauceDriver search for elements that have a "tripType" name, and it then finds the one with the value "oneway", and clicks on it. 
-That was easy. Now you have just clicked on the desired radio button. Let's now select an item from a drop down menu.
+This makes the SharpSauceDriver search for elements that have a "tripType" name, and it then finds the one with the value "oneway", and clicks on it. Much like the loginBy methods, the clickRadioButton methods have different implementations to suite different situations. Currently, there are two methods, clickRadioButtonByName and ClickRadioButtonByID. Each method requires that the desired radio button element has the corresponding attribute (name and id, respectively)to find the element by. Trying to use ClickRadioButtonByID on a radio button with no id will only result in an error.
+Now that we have covered the basics of radio buttons, let's work on selecting an item from a drop down menu.
 <h3>Drop Down Menus</h3>
 Now that we have clicked on a radio button, we can move on and select an item from one of the many drop down menus on the webpage. We may as well choose the drop down menu right below the two radio buttons we looked at previously. This menu is for selecting the number of passengers. Let's see how to use SharpSauce to select a certain number of passengers.
 <br>
