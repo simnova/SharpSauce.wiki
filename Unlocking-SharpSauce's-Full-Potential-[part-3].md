@@ -46,15 +46,15 @@ Let's switch gears here and discuss that "Return True;" statement in the Tutoria
 <h2>Verifying Test Results</h2>
 Looking at the tutorial, the test clicks the link to the Selenium website, but never verifies that the page actually loads. Let's add some code to rectify that mistake. A good way to check if the page has loaded would be to check the title of the webpage. Currently, the best way to do this would be to add these lines before "return true;":
 
-'''
+```
 wait.Until(ExpectedConditions.ElementExists(By.Linktext("Browser Automation")));
 <br>
 String expectedTitle = "Selenium - Web Browser Automation";
 <br>
 bool results = driver.Title == expectedTitle;
-'''
+```
 
-and change 'return true;' to 'return results;'. 
+and change `return true;` to `return results;`. 
 <br>
 Great. So, now, what did we just do? The first line is another wait command. This command specifically waits for an element found on the Selenium home page to appear. The first of the remaining two lines create a string variable that represents what we expect the webpage title to be. The second line compares the actual webpage title (that is the driver.Title part) and the expected title. If they match, then results becomes true, if they don't then results becomes false. Return results then returns whatever value results is and gives it to ExampleTestRemote.
 
