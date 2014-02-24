@@ -24,28 +24,22 @@ Find the method under the [Test] declaration. In our case it is TheLiteTest() me
 
  Now we can get rid of all those errors. Right click on the LiteTest.cs and select exclude from project. Now the only error is that we don't return a value with the TutorialDemoTestCase. This can be fixed by typing "return true;" under your test script. We will go over what this means and how this works with tests later. Now we can run the test, but, as it is, it will produce an error. This error isn't from the code but actually the test itself. What will happen is that the webdriver will type in "Selenium" and <b>instantly</b> look for the link. This produces an error because the link isn't there for another few nanoseconds. To resolve this we need two lines of code:
 
-var wait = new WebDriverWait(driver, TimeSpan.FromMinutes(1));
-
-wait.Until(ExpectedConditions.ElementExists(By.LinkText("Selenium - Web Browser Automation")));
+`var wait = new WebDriverWait(driver, TimeSpan.FromMinutes(1));`
+<br>
+`wait.Until(ExpectedConditions.ElementExists(By.LinkText("Selenium - Web Browser Automation")));`
 
 The first line line sets up a wait variable that enables the webdriver to wait for a specific command for up to a minute. The second line will actually utilize the wait variable to wait for the link to appear before executing the next command. The code should now look like this:
 
+```
 //Insert your test script here
-<br>
 var wait = new WebDriverWait(driver, TimeSpan.FromMinutes(1));
-<br>
 driver.Navigate().GoToUrl(baseURL + "/");
-<br>
 driver.FindElement(By.Id("gbqfq")).Clear();
-<br>
 driver.FindElement(By.Id("gbqfq")).SendKeys("Selenium");
-<br>
 wait.Until(ExpectedConditions.ElementExists(By.LinkText("Selenium - Web Browser Automation")));
-<br>
 driver.FindElement(By.LinkText("Selenium - Web Browser Automation")).Click();
-<br>
 return true;
-
+```
 
 ![InsertTestScript5](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/InsertingTestScript5.png)
 
