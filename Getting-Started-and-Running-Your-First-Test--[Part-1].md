@@ -15,7 +15,7 @@ Now over in panel to the right (Solution Explorer) un-collapse the "ExampleTestP
 
 ![GettingStarted2](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/GettingStartedImg2.png)
 
-Find the private constant strings UserName and AccessKey. These variables are meant to store your Sauce Labs username and access key. You can find your access key at the bottom of the "Activity" pane on your Sauce Labs home page. You need to put your username and access key in the quotations.
+Find the private constant strings `UserName` and` AccessKey`. These variables are meant to store your Sauce Labs username and access key. You can find your access key at the bottom of the "Activity" pane on your Sauce Labs home page. You need to put your username and access key in the quotations.
 You may notice that under these variables are a host of other variables that are important for proper test configuration. We will briefly go over each of these variables.
 <br>
 <br>
@@ -46,7 +46,7 @@ Now scroll down to the code that says "//Remote Test Sequential Template".This i
 One thing to keep in mind about this template is that you generally should not have to make changes to the code found in the template.
 The first thing the method "ExampleTestRemote()" does is read all the lines in the given text file. The file (OS-Browser-Combo-San.txt, in this case) resides in the SharpSauce\ExampleTestProject\bin\Debug folder. The file contains three browser/OS combinations for Sauce Labs to test. (San means three in Japanese!) Next, the method configures a new test for each line in the file, since each line represents a browser/OS combination it is essentially creating a new test for each combination. SharpSauce uses the values of the variables we previously discussed to properly configure each test. 
 
-Now look at the line that says "var results = sauceLabs.RunRemoteTestCase(driver, TutorialDemoTestCase)". This line runs the TutorialDemoTestCase procedure, which is where your test script code will reside.
+Now look at the line, `var results = sauceLabs.RunRemoteTestCase(driver, TutorialDemoTestCase)`. This line runs the TutorialDemoTestCase procedure, which is where your test script code will reside.
 
 The lines of code after the above line exist to capture and record which browser/OS combinations fail a given test.
 
