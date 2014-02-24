@@ -6,9 +6,9 @@ By now you may be very familiar with SharpSauce and all it has to offer. If you 
 <br>
 <br>
 <h2>Filling in the Blank Spaces</h2>
-![FromScratchImg3](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg3.png)
+![FromScratch3](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg3.png)
 <br>
-Now the first thing we are going to want to do is add the proper libraries to this file. Otherwise things like Selenium and the SauceLabsDriver won't work. The best way to do this is copy  all the "using ..." lines at the top of UnitTest3.cs and paste them over what was created in the new file. [FromScratchImg 4 Go Here] Now we will want to make our class capable of running unit tests. To do this simply change your code to look like the code below. The changes you will need to make are <b>[TestClass]</b> and <b>public</b>:
+Now the first thing we are going to want to do is add the proper libraries to this file. Otherwise things like Selenium and the SauceLabsDriver won't work. The best way to do this is copy  all the "using ..." lines at the top of UnitTest3.cs and paste them over what was created in the new file. ![FromScratch4](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg4.png)  Now we will want to make our class capable of running unit tests. To do this simply change your code to look like the code below. The changes you will need to make are <b>[TestClass]</b> and <b>public</b>:
 <br>
 ```
 namespace ExampleTestProject
