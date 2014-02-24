@@ -48,9 +48,7 @@ Looking at the tutorial, the test clicks the link to the Selenium website, but n
 
 ```
 wait.Until(ExpectedConditions.ElementExists(By.Linktext("Browser Automation")));
-
 String expectedTitle = "Selenium - Web Browser Automation";
-
 bool results = driver.Title == expectedTitle;
 ```
 
