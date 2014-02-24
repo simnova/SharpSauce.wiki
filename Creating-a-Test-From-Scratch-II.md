@@ -23,7 +23,7 @@ loginByID
 <br>
 I will provide a brief explanation of what each one does and what the differences all three methods have. All the loginby methods assume that there are two text fields on your webpage, one for a username or username equivalent, and one for a password. It also assumes that both have the same attribute type. (For example, if you choose loginById it assumes that both the username and password fields have ID attributes) If you open your web developer tool and use the magnifying glass icon, you should be able to select individual elements. Go ahead and use this to select the Username text field.
 <br> 
-[fromScratchImg 5 go here!]
+![fromScratch5](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg5.png)
 <br>
 We can see that the username text field has three attributes: type="text", name="userName", and size="10". Notice that there is no ID attribute. Luckily, the element does have a name attribute and it appears like it should be unique to this element. This means we will most likely be using the name attribute to log in.
 <br>
@@ -69,7 +69,7 @@ So now that you have logged in to Mercury Tours using the "tutorial" account you
 <h3>Radio Buttons</h3> 
 The first element on this new page is a radio button that requests you select either a "Round Trip" or "One Way" trip. Use the magnifying glass tool to select one of the clickable buttons. In the image below, I selected the "One Way" button. 
 <br>
-{FromScratchImg 6 Go Here!]
+![FromScratch6](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg6.png)
 <br>
 Much like the text field elements on the previous page, this element has three attributes: 
 <br>
@@ -94,7 +94,7 @@ SelectDropDownValueByName
 <br>
 These methods work much like the loginBy methods. Just like the loginBy methods, we will have to know more about the attributes of the element. Use the magnifying glass tool to select the drop down menu next to the text "Passengers: " as shown in the picture below.
 <br>
-[FromScratchImg 7 Go Here!]
+![FromScratch7] (https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg7.png)
 <br>
 Interestingly enough, this element only has a name attribute. Luckily, we are covered because we have a SelectDropDownValueByName method. So, if we wanted to use this method to select 3 passengers instead of 1 we could use the SelectDropDownValueByName method like so:
 <br>
