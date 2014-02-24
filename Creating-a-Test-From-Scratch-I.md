@@ -2,7 +2,7 @@
 By now you may be very familiar with SharpSauce and all it has to offer. If you aren't, then feel free to stop on by the three part [tutorial](https://github.com/simnova/SharpSauce/wiki/Getting-Started-and-Running-Your-First-Test--%5BPart-1%5D). However, you may currently be stuck using the UnitTest.cs files, which you may wish to use as references, or just not use at all. If that is the case, then this is the page you have been looking for.
 
 <h2>Creating a New CS file</h2>
- So how can you create a new file and create a working test from there? Well, you will want to go to your Solution Explorer panel and right click on "ExampleTestProject" (We aren't going to go over creating a new project because that is a much more complicated task.) Select Add -> New Item. You will then have an "Add New Item" dialogue box open. Select the "Class" item and rename it to whatever you want. Then hit the "Add" button. [FromScratchImg 1 Go Here] [FromScratchImg 2 Go Here]
+ So how can you create a new file and create a working test from there? Well, you will want to go to your Solution Explorer panel and right click on "ExampleTestProject" (We aren't going to go over creating a new project because that is a much more complicated task.) Select Add -> New Item. You will then have an "Add New Item" dialogue box open. Select the "Class" item and rename it to whatever you want. Then hit the "Add" button. ![FromScratch1](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg1.png) ![FromScratch2](https://raw.github.com/simnova/SharpSauce/master/wiki%20Images/FromScratchImg2.png)
 <br>
 <br>
 <h2>Filling in the Blank Spaces</h2>
