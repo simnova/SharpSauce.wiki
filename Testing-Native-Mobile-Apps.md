@@ -12,3 +12,4 @@ Before you can test your application using SharpSauce, you must do a few things:
 
 
 </ol>
+```$ zip -r myApplication.zip myApplication.apk```
