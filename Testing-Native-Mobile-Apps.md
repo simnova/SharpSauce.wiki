@@ -7,5 +7,8 @@ Before you can test your application using SharpSauce, you must do a few things:
 <li>Next, you are going to want to store that .apk file  in a .zip file. You can do this by right-clicking the file, then selecting archive(On windows). Alternatively you can use the command prompt:
 <br>
 `$ zip -r myApplication.zip myApplication.apk`
+</li>
+<li>Now you need to make sure that you have cURL installed on your machine. To do so go to the cURL website 
+
 
 </ol>
