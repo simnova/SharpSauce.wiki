@@ -6,12 +6,12 @@ Before you can test your application using SharpSauce, you must do a few things:
 <li>You should build your mobile application so that it exists in a handy .apk file.</li>
 <li>Next, you are going to want to store that .apk file  in a .zip file. You can do this by right-clicking the file, then selecting archive(On windows). Alternatively you can use the command prompt:</li>
 </ol>
-`$ zip -r myApplication.zip myApplication.apk`
+`zip -r myApplication.zip myApplication.apk`
 <ol start=3>
 <li>Now you need to make sure that you have cURL installed on your machine. To do so, go to the cURL <a href=http://curl.haxx.se>website</a>. Click the link that looks like "<u>curl and libcurl x.yy.0</u>". The "x.yy.0" will be the version number such as 7.35.0. Make sure you click the link for the highest version. This should take you to a page of archived versions of cURL. Click on the link that says: "curl Download Wizard". Then click on the link that says "curl executable". Now follow the instructions to get the proper download. For "flavour", you will likely want to choose "generic". For the OS Version, select your operating system. If your OS is not listed, then choose "unspecified". You should now be able to download a version of cURL with SSL either enabled or disabled. After you download the version you want, copy it into your C:\Windows folder.</li>
 <li>Now we can finally upload the .apk file to Sauce Labs. To do this, open a command prompt with admin rights and navigate to the folder where your "myApplication.zip" file is stored. Then, enter the following command to upload it to sauce labs. Change Sauce-User and Sauce-Key to your Sauce Labs username and access key, respectively</li> 
 </ol>
-```$ curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip```
+```curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip```
 <br>
 <ol type=a>
 <li>You should get a JSON response in the  form of something like this: </li>
