@@ -4,8 +4,8 @@ SharpSauce has the capability to run native mobile apps through Appium and Sauce
 Before you can test your application using SharpSauce, you must do a few things:
 <ol>
 <li>You should build your mobile application so that it exists in a handy .apk file.</li>
-<li>Next, you are going to want to store that .apk file  in a .zip file. You can do this by right-clicking the file, then selecting archive(On windows). Alternatively you can use the command prompt:
-</li></ol>
+<li>Next, you are going to want to store that .apk file  in a .zip file. You can do this by right-clicking the file, then selecting archive(On windows). Alternatively you can use the command prompt:</li>
+</ol>
 <br>
 ```$ zip -r myApplication.zip myApplication.apk```
 <ol type=3>
