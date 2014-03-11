@@ -20,8 +20,13 @@ Before you can test your application using SharpSauce, you must do a few things:
 <ol type=a start=2>
 <li>If you don't get any type of response, your may be running into problems from your workplace's internal network. To side-step this issue use this version of the upload command: </li>
 </ol>
-```curl -u userName:AccessKey -X POST "http://saucelabs.com/rest/v1/storage/userName/android.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @android.zip -x localhost:portNumber --proxy-user Domain\username:password```
+```curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip -x localhost:portNumber --proxy-user Domain\username:password```
 
 <ol type=a start=3>
 <li> you will have to find your portNumber from a program such as <a href=http://www.telerik.com/fiddler>fiddler</a>. Your username and password should be your username and password that you use to log into your work domain.</li>
 </ol>
+<br>
+Now you should be ready to use SharpSauce to test your mobile application.
+
+<h2>Testing Mobile Apps Using SharpSauce</h2>
+Unfortunately, SharpSauce's mobile application testing functionality is currently undergoing refinement. It is not available on this repository. Yet. This page will be updated when it is has been pushed to the repository.
