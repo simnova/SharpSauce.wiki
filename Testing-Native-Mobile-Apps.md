@@ -23,5 +23,5 @@ Before you can test your application using SharpSauce, you must do a few things:
 ```curl -u userName:AccessKey -X POST "http://saucelabs.com/rest/v1/storage/userName/android.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @android.zip -x localhost:portNumber --proxy-user Domain\username:password```
 
 <ol type=a start=3>
-<li> you will have to find your portNumber from a program such as [fiddler](http://www.telerik.com/fiddler). Your username and password should be your username and password that you use to log into your work domain.</li>
+<li> you will have to find your portNumber from a program such as <a href=http://www.telerik.com/fiddler>fiddler</a>. Your username and password should be your username and password that you use to log into your work domain.</li>
 </ol>
