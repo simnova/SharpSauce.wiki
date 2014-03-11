@@ -11,18 +11,17 @@ Before you can test your application using SharpSauce, you must do a few things:
 <li>Now you need to make sure that you have cURL installed on your machine. To do so, go to the cURL [website](http://curl.haxx.se/). Click the link that looks like "<u>curl and libcurl x.yy.0</u>". The "x.yy.0" will be the version number such as 7.35.0. Make sure you click the link for the highest version. This should take you to a page of archived versions of cURL. Click on the link that says: "curl Download Wizard". Then click on the link that says "curl executable". Now follow the instructions to get the proper download. For "flavour", you will likely want to choose "generic". For the OS Version, select your operating system. If your OS is not listed, then choose "unspecified". You should now be able to download a version of cURL with SSL either enabled or disabled. After you download the version you want, copy it into your C:\Windows folder.</li>
 <li>Now we can finally upload the .apk file to Sauce Labs. To do this, open a command prompt with admin rights and navigate to the folder where your "myApplication.zip" file is stored. Then, enter the following command to upload it to sauce labs. Change Sauce-User and Sauce-Key to your Sauce Labs username and access key, respectively</li> 
 </ol>
-```$ curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.
-zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip```
+```$ curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip```
 <br>
 <ol type=a>
 <li>You should get a JSON response in the  form of something like this: </li>
 </ol>
 ```{“username”: “Sauce-User”, “size”: 99999, “md5″: “bc01aad123456789glhf9ee6e8c7eab3″, “filename”: “myApplication.zip”}```
-<ol type=a start=b>
+<ol type=a start=2>
 <li>If you don't get any type of response, your may be running into problems from your workplace's internal network. To side-step this issue use this version of the upload command: </li>
 </ol>
 ```curl -u userName:AccessKey -X POST "http://saucelabs.com/rest/v1/storage/userName/android.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @android.zip -x localhost:portNumber --proxy-user Domain\username:password```
 
-<ol type=a start=c>
+<ol type=a start=3>
 <li> you will have to find your portNumber from a program such as [fiddler](http://www.telerik.com/fiddler). Your username and password should be your username and password that you use to log into your work domain.</li>
 </ol>
