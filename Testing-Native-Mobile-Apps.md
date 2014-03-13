@@ -18,12 +18,12 @@ Before you can test your application using SharpSauce, you must do a few things:
 </ol>
 ```{“username”: “Sauce-User”, “size”: 99999, “md5″: “bc01aad123456789glhf9ee6e8c7eab3″, “filename”: “myApplication.zip”}```
 <ol type=a start=2>
-<li>If you don't get any type of response, your may be running into problems from your workplace's internal network. To side-step this issue use this version of the upload command: </li>
+<li>If you don't get any type of response, your may be running into problems from your workplace's internal network. To side-step this issue, you will need to use a web proxy service. I would recommend using <a href=http://www.telerik.com/fiddler>fiddler</a>. Using fiddler changes the upload command like so: </li>
 </ol>
 ```curl -u Sauce-User:Sauce-Key -X POST "http://saucelabs.com/rest/v1/storage/Sauce-User/myApplication.zip?overwrite=true" -H "Content-Type: application/octet-stream" --data-binary @myApplication.zip -x localhost:portNumber --proxy-user Domain\username:password```
 
 <ol type=a start=3>
-<li> you will have to find your portNumber from a program such as <a href=http://www.telerik.com/fiddler>fiddler</a>. Your username and password should be your username and password that you use to log into your work domain.</li>
+<li> you will have to find the portnumber fiddler listens to in tools -> fiddler options -> connections. Your username and password should be your username and password that you use to log into your work domain.</li>
 </ol>
 <br>
 Now you should be ready to use SharpSauce to test your mobile application.
