@@ -30,3 +30,16 @@ Now you should be ready to use SharpSauce to test your mobile application.
 
 <h2>Testing Mobile Apps Using SharpSauce</h2>
 Unfortunately, SharpSauce's mobile application testing functionality is currently undergoing refinement. It is not available on this repository. Yet. This page will be updated when it is has been pushed to the repository.
+<br>
+For documentation's sake, I would like to document the Desired Capabilities variables used in the mobile test example:
+<br>
+<ol>
+<li>
+<b>_App_Package</b> This capability should be set to the package name of the application. The package name can be found in the AndroidManifest.xml file of the application. "package = 'package name'"</li>
+<li><b>_Device</b> This is what kind emulator sauce labs will be running. It is incredibly important that this variable is correct. The variable will change depending on whether the app is native or hybrid.
+<br>
+Native apps are apps that are written to work on one operating system, whether it is ios or android. Hybrid apps are apps that utilize webview so that they can be ported over easily to multiple platforms running different operating systems. 
+<br>
+If your app is written to be native ios then the _Device variable will be "iphone simulator". If it is native android the _Device variable will be "android". For a hybrid android app, the _Device variable should be "Selendroid". I'm not sure if a hybrid ios app needs a different value.</li>
+<li><b>_App_activity</b> This is the name of the activity that is launched when the application starts. Typically it is under the app package. This value should start with a "."</li>
+</ol>
