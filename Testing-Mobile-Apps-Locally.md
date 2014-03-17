@@ -6,10 +6,26 @@ In order to first get started testing on an emulator, you must have some way to 
 If you successfully completed the instructions, you should now have android studio installed on your machine. You can use this to compile your code through the Build -> Rebuild Project menu options. Once you have built an application it should appear somewhere in an out -> production -> android folder structure. It will be a .apk file.
 
 <h2>Installing Appium</h2>
-Appium is the way I choose to test my mobile applications locally. SharpSauce can work in conjunction with Appium to automate tests on a local emulator. To do this, we must first install Appium on our machines. For those of  you that followed the instructions in the link above, installing Appium is easy. Simply open your command prompt, (make sure you have admin rights) and enter: `npm install -g appium` . That is it. Appium is now installed on your machine. If you did not follow the link above, please look at it for directions on how to install Node to your computer. Once Node is installed, you can enter the command above.
+Appium is the way I choose to test my mobile applications locally. SharpSauce can work in conjunction with Appium to automate tests on a local emulator. To do this, we must first install Appium on our machines. For those of  you that followed the instructions in the link above, installing Appium is easy. Simply open your command prompt, (make sure you have admin rights) and enter: 
+<br>
+`npm install -g appium` 
+<br>
+That is it. Appium is now installed on your machine. If you did not follow the link above, please look at it for directions on how to install Node to your computer. Once Node is installed, you can enter the command above.
 
 <h2>Installing the Application on an Emulator</h2>
-First, make sure that your emulator is running. Then, using your command prompt, enter the command: `adb install Path\To\Application\myApplication.apk`. The application should automatically appear on the emulator. You should now be able to open it up and use it through mouse clicks and typing on a keyboard. However, in order to test this app with Appium and SharpSauce, you will need to uninstall the application. This is because Appium installs the application itself when you run the test, and if it is already installed, Appium won't be able to open the app because of mismatched IDs. As long as your app was installed using Appium, you won't have to uninstall it. In order to uninstall the app, you should enter the command: `adb uninstall ApplicationPackage`. "ApplicationPackage" is the package name of your application. It is usually in the format of "com.Something" or "com.Something.else".
+First, make sure that your emulator is running. Then, using your command prompt, enter the command: 
+<br>
+`adb install Path\To\Application\myApplication.apk`
+<br>
+The application should automatically appear on the emulator. You should now be able to open it up and use it through mouse clicks and typing on a keyboard. However, in order to test this app with Appium and SharpSauce, you will need to uninstall the application. This is because Appium installs the application itself when you run the test, and if it is already installed, Appium won't be able to open the app because of mismatched IDs. As long as your app was installed using Appium, you won't have to uninstall it. In order to uninstall the app, you should enter the command: 
+<br>
+`adb uninstall ApplicationPackage`
+<br>
+"ApplicationPackage" is the package name of your application. It is usually in the format of "com.Something" or "com.Something.else".
 
 <h2>Testing the App Through Appium and SharpSauce</h2>
-With the application not installed on the emulator, you can open up your test in SharpSauce and enter the command (in the command prompt): `appium &`. Make sure that the port 4732 is open on your machine, as that is what Appium will use. Now if you run your test in SharpSauce, Appium will install your application, and run the test automatically.
+With the application not installed on the emulator, you can open up your test in SharpSauce and enter the command (in the command prompt): 
+<br>
+`appium &`
+<br>
+Make sure that the port 4732 is open on your machine, as that is what Appium will use. Now if you run your test in SharpSauce, Appium will install your application, and run the test automatically.
