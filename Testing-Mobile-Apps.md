@@ -36,7 +36,7 @@ For documentation's sake, I would like to document the Desired Capabilities vari
 <ol>
 <li>
 <b>_App_Package</b> This capability should be set to the package name of the application. The package name can be found in the AndroidManifest.xml file of the application. "package = 'package name'"</li>
-<li><b>_Device</b> This is what kind emulator sauce labs will be running. It is incredibly important that this variable is correct. The variable will change depending on whether the app is native or hybrid.
+<li><b>_Device</b> This is what kind of emulator sauce labs will be running. It is incredibly important that this variable is correct. The variable will change depending on whether the app is native or hybrid.
 <br>
 Native apps are apps that are written to work on one operating system, whether it is ios or android. Hybrid apps are apps that utilize webview so that they can be ported over easily to multiple platforms running different operating systems. 
 <br>
@@ -46,5 +46,7 @@ If your app is written to be native ios then the _Device variable will be "iphon
 <li><b>_DeviceType</b> This is to let sauce labs know whether to emulate a phone or a tablet for the test.</li>
 <li><b>_App</b> This is where sauce labs can expect to find your application (in .zip form). If you followed the directions above, and successfully uploaded the file to sauce labs, the value should be something like:
 <br>
-"sauce-storage:myApplication.zip" Note that the "sauce-storage:" part is mandatory (if you followed the steps above). Also note that this only works if the account that was used to upload the file is the same as the one testing the application. </li>
+"sauce-storage:myApplication.zip" Note that the "sauce-storage:" part is mandatory (if you uploaded the application to sauce labs as described in the steps above). Also note that this only works if the account that was used to upload the file is the same as the one testing the application. </li>
 </ol>
+<br>
+A final thing to keep in mind is that sauce-storage is temporary. It only holds uploaded files for 24 hours, so you may have to re-upload your application if you plan to continue testing it days after you upload.
