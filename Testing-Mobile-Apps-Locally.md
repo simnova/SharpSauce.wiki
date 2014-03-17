@@ -1,0 +1,3 @@
+Mobile applications can be difficult things to test. A lot of applications must be tested on a variety of phones and tablets with greatly varying specs and operating systems. To get the most accurate test results, one would have to have a vast collection of mobile devices that most people can't afford and most companies deem unnecessary. Thankfully, emulators exist that allow for virtually any major mobile device to be virtually recreated. There is also plenty of software that allows for automated application testing on both real devices and emulators. This page will discuss how to use an emulator to test your mobile application through SharpSauce.
+
+<h2>Installing Android SDK</h2>
