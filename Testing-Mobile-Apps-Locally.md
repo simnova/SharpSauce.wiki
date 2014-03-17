@@ -2,3 +2,8 @@ Mobile applications can be difficult things to test. A lot of applications must 
 
 <h2>Installing Android SDK</h2>
 In order to first get started testing on an emulator, you must have some way to compile your application code and run an emulator. I would suggest Using Android Studio, just because that is what I am most familiar with, and it is fairly painless to work with. If you prefer eclipse, or another compiler, and already have it installed, then you can skip to the next section. For everyone else, follow this [link](https://github.com/simnova/webdevdocs/wiki/Installing-PhoneGap-and-Android-Studio-on-Windows) to get instructions for installing Android Studio.
+<br>
+If you successfully completed the instructions, you should now have android studio installed on your machine. You can use this to compile your code through the Build -> Rebuild Project menu options. Once you have built an application it should appear somewhere in an out -> production -> android folder structure. It will be a .apk file.
+
+<h2>Installing the Appium</h2>
+Appium is the way I choose to test my mobile applications locally. SharpSauce can work in conjunction with Appium to automate tests on a local emulator. To do this, we must first install Appium on our machines. For those of  you that followed the instructions in the link above, installing Appium is easy. Simply open your command prompt, (make sure you have admin rights) and enter: `npm install -g appium` . That is it. Appium is now installed on your machine. If you did not follow the link above, please look at it for directions on how to install Node to your computer.
