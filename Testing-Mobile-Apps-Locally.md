@@ -19,9 +19,9 @@ First, make sure that your emulator is running. Then, using your command prompt,
 <br>
 The application should automatically appear on the emulator. You should now be able to open it up and use it through mouse clicks and typing on a keyboard. However, in order to test this app with Appium and SharpSauce, you will need to uninstall the application. This is because Appium installs the application itself when you run the test, and if it is already installed, Appium won't be able to open the app because of mismatched IDs. As long as your app was installed using Appium, you won't have to uninstall it. In order to uninstall the app, you should enter the command: 
 <br>
-`adb uninstall ApplicationPackage`
+`adb uninstall Application.Package`
 <br>
-"ApplicationPackage" is the package name of your application. It is usually in the format of "com.Something" or "com.Something.else".
+"Application.Package" is the package name of your application. It is usually in the format of "com.Something" or "com.Something.else".
 
 <h2>Testing the App Through Appium and SharpSauce</h2>
 With the application not installed on the emulator, you can open up your test in SharpSauce and enter the command (in the command prompt): 
