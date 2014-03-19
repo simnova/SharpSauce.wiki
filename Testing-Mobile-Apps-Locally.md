@@ -38,4 +38,12 @@ If you are trying to test a hybrid app, then you will likely need to have this l
 </ul>
 `driver.SwitchTo().Window("WEBVIEW");`
 <br>
-What this line does, is it sets the webdriver to expect webelements. If your app is being built through cordova or phonegap, this will allow you to test it. Note that "driver" is the name of my RemoteWebDriver variable, you may have a different name.
+What this line does, is it sets the webdriver to expect webelements. If your app is being built through cordova or phonegap, this will allow you to test it. Note that "driver" is the name of my RemoteWebDriver variable, you may have a different name. 
+
+<ul>
+<li><b>How do Capabilities Differ Between Remote and Local?</b>
+<br>
+The simple answer is that the device capabilities don't differ too much from remote to local. You may notice that local test have more capabilities than remote tests. The only capability where the difference truly matters is the device capability. For example, if you are using Sauce Labs to test an Android hybrid app, you will want to set the device capability to "Selendroid". However, to do the same test locally, you would need to set the device capability to "Android". 
+</li>
+
+</ul>
