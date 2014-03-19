@@ -31,7 +31,7 @@ With the application not installed on the emulator, you can open up your test in
 Make sure that the port 4732 is open on your machine, as that is what Appium will use. Now if you run your test in SharpSauce, Appium will install your application, and run the test automatically.
 
 <h2>TroubleShooting Problems</h2>
-<ol>
+<ul>
 <li><b>The test can't find elements in a hybrid app</b>
 <br>
 If you are trying to test a hybrid app, then you will likely need to have this line before you try to find any elements on your app:
@@ -40,4 +40,4 @@ If you are trying to test a hybrid app, then you will likely need to have this l
 <br>
 What this line does, is it sets the webdriver to expect webelements. If your app is being built through cordova or phonegap, this will allow you to test it. Note that "driver" is the name of my RemoteWebDriver variable, you may have a different name.
 </li>
-</ol>
+</ul>
