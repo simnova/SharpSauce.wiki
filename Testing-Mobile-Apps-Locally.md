@@ -34,10 +34,8 @@ Make sure that the port 4732 is open on your machine, as that is what Appium wil
 <ul>
 <li><b>The test can't find elements in a hybrid app</b>
 <br>
-If you are trying to test a hybrid app, then you will likely need to have this line before you try to find any elements on your app:
-<br>
+If you are trying to test a hybrid app, then you will likely need to have this line before you try to find any elements on your app:</li>
 `driver.SwitchTo().Window("WEBVIEW");`
 <br>
 What this line does, is it sets the webdriver to expect webelements. If your app is being built through cordova or phonegap, this will allow you to test it. Note that "driver" is the name of my RemoteWebDriver variable, you may have a different name.
-</li>
 </ul>
