@@ -40,7 +40,7 @@ For documentation's sake, I would like to document the Desired Capabilities vari
 <br>
 Native apps are apps that are written to work on one operating system, whether it is ios or android. Hybrid apps are apps that utilize webview so that they can be ported over easily to multiple platforms running different operating systems. 
 <br>
-If your app is written to be native ios then the _Device variable will be "iphone simulator". If it is native android the _Device variable will be "android". For a hybrid android app, the _Device variable should be "Selendroid". I'm not sure if a hybrid ios app needs a different value.</li>
+If your app is written to be native ios then the _Device variable will be "iphone simulator". If it is native android the _Device variable will be "android". For a hybrid android app, the _Device variable should be "Selendroid". I'm not sure if a hybrid ios app needs a different value.I would assume that it does gven the "droid" part of "selendroid".</li>
 <li><b>_App_activity</b>: This is the name of the activity that is launched when the application starts. Typically it is under the app package. This value should start with a "."</li>
 <li><b>_Version</b>: This variable is actually more for the tester, since the actual version is taken from the text file that is read. In any case, this should be the version number of the operating system you plan to test on.</li>
 <li><b>_DeviceType</b>: This is to let sauce labs know whether to emulate a phone or a tablet for the test.</li>
@@ -49,4 +49,5 @@ If your app is written to be native ios then the _Device variable will be "iphon
 "sauce-storage:myApplication.zip" Note that the "sauce-storage:" part is mandatory (if you uploaded the application to sauce labs as described in the steps above). Also note that this only works if the account that was used to upload the file is the same as the one testing the application. </li>
 </ol>
 <br>
+There does exist an example of a mobile test. Given that the app uses cordova phonegap, I'm not entirely sure how well the example test script would work on a native app. However, for a hybrid app using webview, the example works pretty well. In fact there is virtually no real difference than writing a script for a webview app than for a web-based application. The only real difference is switching the driver window to webview at the beginning of the test. It appears that all SharpSauce methods apply to webview apps including the wait methods.
 A final thing to keep in mind is that sauce-storage is temporary. It only holds uploaded files for 24 hours, so you may have to re-upload your application if you plan to continue testing it days after you upload.
