@@ -45,7 +45,7 @@ What this line does, is it sets the webdriver to expect webelements. If your app
 <br>
 The simple answer is that the device capabilities don't differ too much from remote to local. You may notice that local test have more capabilities than remote tests. The only capability where the difference truly matters is the device capability. For example, if you are using Sauce Labs to test an Android hybrid app, you will want to set the device capability to "Selendroid". However, to do the same test locally, you would need to set the device capability to "Android". 
 </li>
-<li><b>Which Web Driver Should Used for Local Testing?</b>
+<li><b>Which Web Driver Should be Used for Local Testing?</b>
 <br>
 In order to test an app locally, you will need to use the RemoteWebDriver object. If you wish to test remotely using Sauce Labs, you will want to use the SauceLabsDriver object. The difference between the two is that the SauceLabsDriver can do everything the RemoteWebDriver can, but the RemoteWebDriver can't do everything the SauceLabsDriver can. I should clarify. Technically the RemoteWebDriver can do everything the SauceLabsDriver can, but it requires the user to have more code. For instance, using the SauceLabsDriver, you can select dropdown values in a single line of code. Whereas the RemoteWebDriver takes three lines of code to accomplish the same task. However, the SauceLabsDriver can only be used if you are connecting to Sauce Labs for testing.
 </li>
