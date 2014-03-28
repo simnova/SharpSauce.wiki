@@ -28,7 +28,7 @@ With the application not installed on the emulator, you can open up your test in
 <br>
 `appium &`
 <br>
-Make sure that the port 4732 is open on your machine, as that is what Appium will use. Now if you run your test in SharpSauce, Appium will install your application, and run the test automatically.
+Make sure that the port 4732 is open on your machine, as that is what Appium will use. Now if you run your test in SharpSauce, Appium will install your application, and run the test automatically. Your test script should not look too different from a standard script. The main difference will be that you will need to use a driver.switchTo("WEBVIEW") command before you can run any other webdriver command. This line only applies if you are using a webview application.
 
 <h2>TroubleShooting Problems</h2>
 <ul>
